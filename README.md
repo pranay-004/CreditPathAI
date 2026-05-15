@@ -199,6 +199,4 @@ Example response:
 - Add deployment setup for the API and frontend
 - Replace local dataset files with cloud storage or release artifacts if repository size becomes a concern
 
-## License
-
-This project is available for learning and portfolio use. Add a formal license file before using it in production or distributing it widely.
+ 
